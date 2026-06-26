@@ -1,0 +1,58 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+
+  font-family: var(--font-body);
+  color: #404040;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+:root {
+  --color-bg: #f7f7f7;
+
+  --color-text-primary: #404040;
+  --color-text-secondary: #666666;
+
+  --color-purple: #8e44ad;
+  --color-blue: #2980b9;
+  --color-turquoise: #1abc9c;
+  --color-green: #8bc34a;
+  --color-orange: #f39c12;
+  --color-pink: #e91e63;
+
+  --font-body: sans-serif;
+  --font-heading: serif;
+}
