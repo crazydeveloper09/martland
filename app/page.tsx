@@ -123,23 +123,23 @@ const scrollToContent = () => {
 
               <span className={styles.pipe}>|</span>
 
-              <a href="mailto:martlandstudiobarw@gmail.com">
+              <a href="mailto:martlandstudio@gmail.com">
                 <Mail size={18} />
-                martlandstudiobarw@gmail.com
+                martlandstudio@gmail.com
               </a>
               <span className={styles.pipe}>|</span>
 
               <a
-                href="https://facebook.com/martlandstudiobarw1"
+                href="https://facebook.com/martlandstudio"
                 target="_blank"
               >
                 <FaFacebook size={18} />
-                Martland - Studio Barw
+                Martland Studio
               </a>
             </div>
 
             <p className={styles.copyright}>
-              © 2026 Martland Studio Barw | Wszelkie prawa zastrzeżone
+              © 2026 Martland Studio | Wszelkie prawa zastrzeżone
               <br />
               <br />
               Realizacja: <a href="https://www.maciejsolutions.pl" target="_blank">Maciej Solutions </a>
